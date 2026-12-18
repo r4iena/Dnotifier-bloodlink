@@ -1,0 +1,321 @@
+{
+  "users": {
+    "d_c777074d3e56": {
+      "id": "d_c777074d3e56",
+      "role": "donor",
+      "name": "raiena shahzad",
+      "city": "Lahore",
+      "phone": "12345678",
+      "createdAt": "2026-12-18T09:06:29.651Z",
+      "bloodGroup": "B+",
+      "available": true,
+      "lastDonation": null,
+      "donations": 0,
+      "tokenHashes": [
+        "41b9930320ddb92f2c1902b9c34bfa82bf8e7185a307be3082ad3b3b027eada1"
+      ],
+      "sharePhone": false,
+      "showOnHallOfFame": true,
+      "lang": "en"
+    },
+    "r_2dda89d3f38d": {
+      "id": "r_2dda89d3f38d",
+      "role": "requester",
+      "name": "team darinda",
+      "city": "Lahore",
+      "phone": "",
+      "createdAt": "2026-12-18T09:09:18.741Z",
+      "tokenHashes": [
+        "8e337cdd3c62e80573fe925322fb2e59949586ef78dea3443f1d2c1ce944f2b4"
+      ],
+      "lang": "en"
+    },
+    "d_3dead31b5f53": {
+      "id": "d_3dead31b5f53",
+      "role": "donor",
+      "name": "darinda",
+      "city": "Lahore",
+      "phone": "03454589567",
+      "phoneKey": "923454589567",
+      "lat": 31.522,
+      "lng": 74.39,
+      "lang": "en",
+      "createdAt": "2026-12-18T09:52:47.219Z",
+      "bloodGroup": "A-",
+      "available": true,
+      "lastDonation": null,
+      "donations": 0,
+      "sharePhone": false,
+      "showOnHallOfFame": true,
+      "tokenHashes": [
+        "c8eb3e182da4b3bd2239609fa54d636f1e70dfd9084d409c73d5889904dd34a5"
+      ]
+    },
+    "r_63c20acb296a": {
+      "id": "r_63c20acb296a",
+      "role": "requester",
+      "name": "Team darindaa",
+      "city": "Karachi",
+      "phone": "15548965132132",
+      "phoneKey": "15548965132132",
+      "lang": "en",
+      "createdAt": "2026-12-18T09:57:15.937Z",
+      "verified": false,
+      "tokenHashes": [
+        "0b5472a682e8d4a7a3040fb3cbbf8cbb710f596057bc196e082a324b951534e3"
+      ]
+    },
+    "d_703fe88f9f3f": {
+      "id": "d_703fe88f9f3f",
+      "role": "donor",
+      "name": "hurmat",
+      "city": "Lahore",
+      "phone": "0315446958",
+      "phoneKey": "0315446958",
+      "lat": 31.522,
+      "lng": 74.391,
+      "lang": "en",
+      "createdAt": "2026-12-18T10:49:20.405Z",
+      "bloodGroup": "A-",
+      "available": true,
+      "lastDonation": null,
+      "donations": 0,
+      "sharePhone": true,
+      "showOnHallOfFame": true,
+      "tokenHashes": [
+        "ff6603315ee46e7164780b4533d35eef079b53fa21c2912884077112220bb1e8"
+      ]
+    },
+    "d_5c6391213d59": {
+      "id": "d_5c6391213d59",
+      "role": "donor",
+      "name": "blah blah",
+      "city": "Karachi",
+      "phone": "654845151321",
+      "phoneKey": "654845151321",
+      "lat": 31.522,
+      "lng": 74.391,
+      "lang": "en",
+      "createdAt": "2026-12-18T10:59:16.064Z",
+      "bloodGroup": "A-",
+      "available": true,
+      "lastDonation": null,
+      "donations": 0,
+      "sharePhone": false,
+      "showOnHallOfFame": true,
+      "tokenHashes": [
+        "1bf3d338b69020e693a4b414fc168c701f8194b4a11845e3eb996a76a2737f16"
+      ]
+    },
+    "d_f1581773fd92": {
+      "id": "d_f1581773fd92",
+      "role": "donor",
+      "name": "rai",
+      "city": "Karachi",
+      "phone": "258521589895",
+      "phoneKey": "258521589895",
+      "lang": "en",
+      "createdAt": "2026-12-18T11:00:00.315Z",
+      "bloodGroup": "A-",
+      "available": true,
+      "lastDonation": null,
+      "donations": 0,
+      "sharePhone": true,
+      "showOnHallOfFame": true,
+      "tokenHashes": [
+        "6fb74987472cec7f58ef15233676607b2224b3dc7da29919811e9dc588d7255a"
+      ]
+    }
+  },
+  "requests": {
+    "req_f725228ef8ab": {
+      "id": "req_f725228ef8ab",
+      "requesterId": "r_2dda89d3f38d",
+      "requesterName": "team darinda",
+      "patientGroup": "B+",
+      "units": 1,
+      "hospital": "Darinda Hospital",
+      "city": "Lahore",
+      "urgency": "critical",
+      "neededBy": null,
+      "note": "",
+      "contactPhone": "3456781211",
+      "status": "fulfilled",
+      "createdAt": "2026-12-18T09:10:06.885Z",
+      "notifiedDonorIds": [
+        "d_c777074d3e56"
+      ],
+      "responses": [
+        {
+          "donorId": "d_c777074d3e56",
+          "name": "raiena shahzad",
+          "bloodGroup": "B+",
+          "phone": "12345678",
+          "status": "coming",
+          "at": "2026-12-18T09:10:37.707Z"
+        }
+      ],
+      "closedAt": "2026-12-18T09:10:48.939Z",
+      "events": [],
+      "confirmedDonorIds": [],
+      "reports": [],
+      "escalationStage": 0
+    },
+    "req_0babe8199ed4": {
+      "id": "req_0babe8199ed4",
+      "requesterId": "r_63c20acb296a",
+      "requesterName": "Team darindaa",
+      "patientGroup": "B+",
+      "patientName": null,
+      "units": 2,
+      "hospital": "Civil Hospital ward 4",
+      "city": "Karachi",
+      "lat": 0,
+      "lng": 0,
+      "radiusKm": 50,
+      "urgency": "critical",
+      "neededBy": null,
+      "note": "",
+      "contactPhone": "15548965132132",
+      "planId": null,
+      "status": "open",
+      "createdAt": "2026-12-18T09:58:13.250Z",
+      "notifiedDonorIds": [],
+      "responses": [],
+      "confirmedDonorIds": [],
+      "reports": [],
+      "escalationStage": 2,
+      "events": [
+        {
+          "kind": "created",
+          "text": "Request posted; 0 matching donor(s) alerted.",
+          "at": "2026-12-18T09:58:13.251Z"
+        },
+        {
+          "kind": "escalated",
+          "text": "Search widened to 25 km: 0 more donor(s) alerted, 0 reminded.",
+          "at": "2026-12-18T09:59:21.444Z",
+          "stage": 1,
+          "radiusKm": 25,
+          "newlyAlerted": 0,
+          "reminded": 0,
+          "advice": null,
+          "adviceSource": "template",
+          "via": "dnotifier-workflow"
+        },
+        {
+          "kind": "escalated",
+          "text": "Search widened to 50 km: 0 more donor(s) alerted, 0 reminded.",
+          "at": "2026-12-18T10:00:29.458Z",
+          "stage": 2,
+          "radiusKm": 50,
+          "newlyAlerted": 0,
+          "reminded": 0,
+          "advice": "Fewer donors than needed have said yes so far. We've widened the search and alerted more donors.\n• Ask the hospital blood bank whether they can issue blood now against replacement donors later.\n• Contact: The hospital's own blood bank / transfusion department; Fatimid Foundation (blood & thalassaemia services); Husaini Blood Bank; Indus Hospital Blood Center.\n• Ask family and friends with B+ or a compatible group to come to the hospital.",
+          "adviceSource": "template",
+          "via": "dnotifier-workflow"
+        }
+      ],
+      "stagesAlerted": [
+        1,
+        2
+      ],
+      "lastExecutionId": "exec_3855788654b6"
+    },
+    "req_44b2ed74e9ad": {
+      "id": "req_44b2ed74e9ad",
+      "requesterId": "r_63c20acb296a",
+      "requesterName": "Team darindaa",
+      "patientGroup": "A-",
+      "patientName": null,
+      "units": 2,
+      "hospital": "Civil Hospital ward 4",
+      "city": "Karachi",
+      "lat": 0,
+      "lng": 0,
+      "radiusKm": 50,
+      "urgency": "critical",
+      "neededBy": null,
+      "note": "",
+      "contactPhone": "15548965132132",
+      "planId": null,
+      "status": "open",
+      "createdAt": "2026-12-18T10:02:57.392Z",
+      "notifiedDonorIds": [
+        "d_f1581773fd92"
+      ],
+      "responses": [
+        {
+          "donorId": "d_f1581773fd92",
+          "name": "rai",
+          "bloodGroup": "A-",
+          "phone": "258521589895",
+          "status": "coming",
+          "at": "2026-12-18T11:02:17.994Z"
+        }
+      ],
+      "confirmedDonorIds": [],
+      "reports": [],
+      "escalationStage": 2,
+      "events": [
+        {
+          "kind": "created",
+          "text": "Request posted; 0 matching donor(s) alerted.",
+          "at": "2026-12-18T10:02:57.393Z"
+        },
+        {
+          "kind": "escalated",
+          "text": "Search widened to 25 km: 0 more donor(s) alerted, 0 reminded.",
+          "at": "2026-12-18T10:03:49.575Z",
+          "stage": 1,
+          "radiusKm": 25,
+          "newlyAlerted": 0,
+          "reminded": 0,
+          "advice": null,
+          "adviceSource": "template",
+          "via": "dnotifier-workflow"
+        },
+        {
+          "kind": "escalated",
+          "text": "Search widened to 50 km: 0 more donor(s) alerted, 0 reminded.",
+          "at": "2026-12-18T10:04:59.180Z",
+          "stage": 2,
+          "radiusKm": 50,
+          "newlyAlerted": 0,
+          "reminded": 0,
+          "advice": "Fewer donors than needed have said yes so far. We've widened the search and alerted more donors.\n• Ask the hospital blood bank whether they can issue blood now against replacement donors later.\n• Contact: The hospital's own blood bank / transfusion department; Fatimid Foundation (blood & thalassaemia services); Husaini Blood Bank; Indus Hospital Blood Center.\n• Ask family and friends with A- or a compatible group to come to the hospital.",
+          "adviceSource": "template",
+          "via": "dnotifier-workflow"
+        },
+        {
+          "kind": "donor_coming",
+          "text": "rai (A-) is coming.",
+          "at": "2026-12-18T11:02:17.994Z"
+        }
+      ],
+      "stagesAlerted": [
+        1,
+        2
+      ],
+      "lastExecutionId": "exec_8b9520b11d3e",
+      "firstComingAt": "2026-12-18T11:02:17.994Z"
+    }
+  },
+  "plans": {},
+  "chats": {
+    "req_44b2ed74e9ad~d_f1581773fd92": {
+      "id": "req_44b2ed74e9ad~d_f1581773fd92",
+      "requestId": "req_44b2ed74e9ad",
+      "donorId": "d_f1581773fd92",
+      "requesterId": "r_63c20acb296a",
+      "messages": [
+        {
+          "from": "requester",
+          "name": "Team darindaa",
+          "text": "hello 123",
+          "at": "2026-12-18T11:02:36.696Z"
+        }
+      ]
+    }
+  }
+}
